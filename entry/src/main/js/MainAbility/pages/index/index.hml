@@ -1,0 +1,66 @@
+<div class="root">
+  <!-- En-tete : Phase, heure et chrono -->
+  <div class="header">
+    <div class="phase-badge" style="background-color: {{phaseBg}};">
+      <text class="phase-text" style="color: {{phaseColor}};">{{phaseLabel}}</text>
+    </div>
+    <text class="time-text">{{currentTime}}</text>
+    <text class="chrono-text">{{displayChrono}}</text>
+  </div>
+
+  <!-- Bloc principal : Altitude AGL -->
+  <div class="alt-box">
+    <text class="alt-label">ALTITUDE AGL ({{gpsStatus}})</text>
+    <text class="alt-value">{{altitude}} M</text>
+  </div>
+
+  <!-- Grille de telemetrie 2x3 -->
+  <div class="grid">
+    <div class="grid-row">
+      <div class="cell">
+        <text class="cell-title c-green">VIT. VERT.</text>
+        <text class="cell-val">{{vSpeedKmh}} KM/H</text>
+      </div>
+      <div class="cell">
+        <text class="cell-title c-green">VIT. HORIZ.</text>
+        <text class="cell-val">{{hSpeedKmh}} KM/H</text>
+      </div>
+    </div>
+
+    <div class="grid-row">
+      <div class="cell">
+        <text class="cell-title c-cyan">FORCE G</text>
+        <text class="cell-val">{{gForce}} G</text>
+      </div>
+      <div class="cell">
+        <text class="cell-title c-cyan">CAP</text>
+        <text class="cell-val">{{heading}}</text>
+      </div>
+    </div>
+
+    <div class="grid-row">
+      <div class="cell">
+        <text class="cell-title c-pink">COEUR</text>
+        <text class="cell-val">{{heartRateText}}</text>
+      </div>
+      <div class="cell">
+        <text class="cell-title c-pink">PRESSION</text>
+        <text class="cell-val">{{pressure}} HPA</text>
+      </div>
+    </div>
+  </div>
+
+  <!-- Barre d'actions -->
+  <div class="footer" if="{{isJumping}}">
+    <input type="button" class="btn-stop" value="{{stopBtnLabel}}" onclick="stopJump" />
+  </div>
+
+  <div class="footer-col" else>
+    <input type="button" class="btn-start" value="DEMARRER SAUT" onclick="startJump" />
+    <div class="sub-actions">
+      <input type="button" class="btn-mini" value="CAL. 0M" onclick="calibrateGround" />
+      <input type="button" class="btn-mini" value="RESUME" onclick="openLastStats" />
+      <input type="button" class="btn-mini" value="DEMO" onclick="runDemoJump" />
+    </div>
+  </div>
+</div>

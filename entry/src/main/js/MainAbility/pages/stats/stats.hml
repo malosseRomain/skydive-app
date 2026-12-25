@@ -1,0 +1,102 @@
+<div class="root">
+  <div class="header">
+    <text class="title">{{pageTitle}}</text>
+    <text class="subtitle" if="{{isDemo}}">MODE SIMULATION</text>
+  </div>
+
+  <div class="empty-box" if="{{!hasData}}">
+    <text class="empty-text">Aucun saut enregistre.</text>
+    <text class="empty-sub">Lancez un saut ou essayez DEMO.</text>
+  </div>
+
+  <list class="stats-list" else>
+    <list-item class="stat-item">
+      <div class="stat-row">
+        <div class="stat-col">
+          <text class="lbl c-gold">TEMPS TOTAL</text>
+          <text class="val c-gold">{{totalTimeText}}</text>
+        </div>
+        <div class="stat-col">
+          <text class="lbl c-blue">VIT. MAX (V)</text>
+          <text class="val c-blue">{{maxVSpeedText}}</text>
+        </div>
+      </div>
+      <div class="sep"></div>
+    </list-item>
+
+    <list-item class="stat-item">
+      <div class="stat-row">
+        <div class="stat-col">
+          <text class="lbl c-gold">CHUTE LIBRE</text>
+          <text class="val c-gold">{{freefallTimeText}}</text>
+        </div>
+        <div class="stat-col">
+          <text class="lbl c-blue">VIT. MAX (H)</text>
+          <text class="val c-blue">{{maxHSpeedText}}</text>
+        </div>
+      </div>
+      <div class="sep"></div>
+    </list-item>
+
+    <list-item class="stat-item">
+      <div class="stat-row">
+        <div class="stat-col">
+          <text class="lbl c-gold">TEMPS VOILE</text>
+          <text class="val c-gold">{{canopyTimeText}}</text>
+        </div>
+        <div class="stat-col">
+          <text class="lbl c-purple">FORCE G MAX</text>
+          <text class="val c-purple">{{maxGForceText}}</text>
+        </div>
+      </div>
+      <div class="sep"></div>
+    </list-item>
+
+    <list-item class="stat-item">
+      <div class="stat-row">
+        <div class="stat-col">
+          <text class="lbl c-green">ALT. SORTIE</text>
+          <text class="val c-green">{{exitAltText}}</text>
+        </div>
+        <div class="stat-col">
+          <text class="lbl c-cyan">ALT. OUVERT.</text>
+          <text class="val c-cyan">{{openingAltText}}</text>
+        </div>
+      </div>
+      <div class="sep"></div>
+    </list-item>
+
+    <list-item class="stat-item">
+      <div class="stat-row">
+        <div class="stat-col">
+          <text class="lbl c-green">ALT. MAX</text>
+          <text class="val c-green">{{maxAltText}}</text>
+        </div>
+        <div class="stat-col">
+          <text class="lbl c-pink">COEUR MAX</text>
+          <text class="val c-pink">{{maxHrText}}</text>
+        </div>
+      </div>
+      <div class="sep"></div>
+    </list-item>
+
+    <list-item class="stat-item">
+      <div class="stat-row">
+        <div class="stat-col">
+          <text class="lbl c-pink">COEUR MOY.</text>
+          <text class="val c-pink">{{avgHrText}}</text>
+        </div>
+        <div class="stat-col">
+          <text class="lbl c-cyan">DIST. GPS</text>
+          <text class="val c-cyan">{{distText}}</text>
+        </div>
+      </div>
+      <div class="sep"></div>
+    </list-item>
+  </list>
+
+  <div class="actions">
+    <input type="button" class="btn-gps" value="TRACE GPS" onclick="openGps" if="{{hasData}}" />
+    <input type="button" class="btn-back" value="ACCUEIL" onclick="goBack" />
+  </div>
+</div>

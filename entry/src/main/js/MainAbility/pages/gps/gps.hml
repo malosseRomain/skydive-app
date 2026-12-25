@@ -1,0 +1,25 @@
+<div class="root">
+  <text class="title">TRACE GPS DU SAUT</text>
+
+  <div class="legend">
+    <text class="leg-climb">MONTEE</text>
+    <text class="leg-free">CHUTE</text>
+    <text class="leg-canopy">VOILE</text>
+  </div>
+
+  <div class="canvas-wrap" if="{{hasTrack}}">
+    <canvas id="gpsCanvas" ref="gpsCanvas" class="gps-canvas"></canvas>
+  </div>
+
+  <div class="no-gps" else>
+    <text class="no-gps-title">Aucun trace GPS</text>
+    <text class="no-gps-sub">{{noGpsReason}}</text>
+  </div>
+
+  <text class="meta">{{metaText}}</text>
+
+  <div class="actions">
+    <input type="button" class="btn-stats" value="STATS" onclick="goStats" />
+    <input type="button" class="btn-home" value="ACCUEIL" onclick="goHome" />
+  </div>
+</div>

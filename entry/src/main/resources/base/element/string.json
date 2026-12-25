@@ -1,0 +1,32 @@
+{
+  "string": [
+    {
+      "name": "app_name",
+      "value": "Parachute Fit5"
+    },
+    {
+      "name": "module_desc",
+      "value": "Application de suivi de saut en parachute pour Huawei Watch Fit 5 Pro."
+    },
+    {
+      "name": "mainability_desc",
+      "value": "Altimetre, vitesse, force G, cardio et trace GPS pour le parachutisme."
+    },
+    {
+      "name": "perm_reason_location",
+      "value": "Necessaire pour enregistrer le trace GPS et la vitesse horizontale."
+    },
+    {
+      "name": "perm_reason_motion",
+      "value": "Necessaire pour mesurer la force G et les mouvements du saut."
+    },
+    {
+      "name": "perm_reason_health",
+      "value": "Necessaire pour lire votre rythme cardiaque pendant le saut."
+    },
+    {
+      "name": "perm_reason_vibrate",
+      "value": "Necessaire pour les alertes vibrantes d'altitude."
+    }
+  ]
+}
